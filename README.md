@@ -15,8 +15,7 @@ Engineering student in Artificial Intelligence and Cybersecurity, based in Damas
 
 [![Ostazi](https://img.shields.io/badge/Ostazi-live%20product-3ddc97?style=flat-square)](https://ostazi-edu.com)
 [![Skills](https://img.shields.io/badge/skills-360%20open%20library-d97757?style=flat-square)](https://github.com/Zuhair-01/claude-skills-and-systems)
-[![Website](https://img.shields.io/badge/zuhairalwazzour.vercel.app-6d8bff?style=flat-square)](https://zuhairalwazzour.vercel.app)
-[![Portfolio](https://img.shields.io/badge/portfolio-work%20%26%20case%20studies-e8e2d4?style=flat-square)](https://zuhair-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/portfolio-zuhair--portfolio.vercel.app-A51223?style=flat-square)](https://zuhair-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-9b6dff?style=flat-square)](https://www.linkedin.com/in/zuhairalwazzour)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Zuhair-01&color=6d8bff&style=flat-square&label=views)
@@ -90,8 +89,7 @@ shipping Ostazi.
 
 <div align="center">
 <br>
-<a href="https://zuhairalwazzour.vercel.app">zuhairalwazzour.vercel.app</a> ·
-<a href="https://zuhair-portfolio.vercel.app">Portfolio</a> ·
+<a href="https://zuhair-portfolio.vercel.app"><b>Portfolio</b></a> ·
 <a href="https://ostazi-edu.com">Ostazi</a> ·
 <a href="https://www.linkedin.com/in/zuhairalwazzour">LinkedIn</a> ·
 <a href="https://x.com/zuhairalwazzour">X</a>
