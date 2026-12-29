@@ -10,8 +10,7 @@
 <a href="https://zuhair-portfolio.vercel.app"><img src="assets/portfolio.svg" alt="Portfolio and case studies" width="220" height="32"></a>
 <a href="https://www.linkedin.com/in/zuhairalwazzour"><img src="assets/linkedin.svg" alt="LinkedIn" width="96" height="32"></a>
 <a href="https://x.com/zuhairalwazzour"><img src="assets/x.svg" alt="X" width="46" height="32"></a>
-<a href="https://instagram.com/zuhair._ai"><img src="assets/ig-ai.svg" alt="Instagram zuhair._ai" width="172" height="32"></a>
-<a href="https://instagram.com/zuhaira.careers"><img src="assets/ig-careers.svg" alt="Instagram zuhaira.careers" width="214" height="32"></a>
+<a href="https://instagram.com/zuhair._wazzour"><img src="assets/ig.svg" alt="Instagram" width="104" height="32"></a>
 </p>
 
 </div>
