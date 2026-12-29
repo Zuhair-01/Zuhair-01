@@ -1,96 +1,82 @@
 <div align="center">
-<img src="portrait.svg" alt="~/$ ./portrait.sh — ASCII portrait of Zuhair Alwazzour in a terminal window" width="480">
+
+<img src="banner.svg" alt="Zuhair Alwazzour: AI engineer and freelance web developer, founder of Ostazi. Portrait drawn with code." width="900">
 <br>
-<sub>run it yourself: <code>./portrait.sh</code></sub>
-</div>
+<sub>the portrait also runs in a terminal: <code>./portrait.sh</code></sub>
 
-<h1 align="center">Zuhair Alwazzour</h1>
-<p align="center"><b>زهير الوزّور</b> · AI &amp; Cybersecurity Engineering Student · Builder &amp; Problem Solver</p>
-<p align="center">
-Engineering student in Artificial Intelligence and Cybersecurity, based in Damascus. Solo founder of <a href="https://ostazi-edu.com"><b>Ostazi</b></a> — a live tutoring marketplace serving students across Syria.<br>
-<i>I build the whole system myself: database, backend, interface, deployment, support. That is why my repos carry test counts instead of screenshots.</i>
-</p>
+**AI & Cybersecurity engineering student.** I build bilingual websites, automations and AI systems, and I run my own products.
 
-<div align="center">
-
-[![Ostazi](https://img.shields.io/badge/Ostazi-live%20product-3ddc97?style=flat-square)](https://ostazi-edu.com)
-[![Skills](https://img.shields.io/badge/skills-360%20open%20library-d97757?style=flat-square)](https://github.com/Zuhair-01/claude-skills-and-systems)
-[![Portfolio](https://img.shields.io/badge/portfolio-zuhair--portfolio.vercel.app-A51223?style=flat-square)](https://zuhair-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-9b6dff?style=flat-square)](https://www.linkedin.com/in/zuhairalwazzour)
-
-![Profile views](https://komarev.com/ghpvc/?username=Zuhair-01&color=6d8bff&style=flat-square&label=views)
+[![Portfolio](https://img.shields.io/badge/Portfolio-case%20studies-f2a93b?style=for-the-badge)](https://zuhair-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/zuhairalwazzour)
+[![X](https://img.shields.io/badge/X-follow-30363d?style=for-the-badge)](https://x.com/zuhairalwazzour)
+[![Instagram AI](https://img.shields.io/badge/Instagram-zuhair.__ai-c13584?style=for-the-badge)](https://instagram.com/zuhair._ai)
+[![Instagram careers](https://img.shields.io/badge/Instagram-zuhaira.careers-c13584?style=for-the-badge)](https://instagram.com/zuhaira.careers)
 
 </div>
 
----
+## Businesses and products
 
-### What I build for clients
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ostazi-edu.com"><img src="assets/ostazi.jpg" alt="Ostazi home page" width="430"></a>
+<h3><a href="https://ostazi-edu.com">Ostazi</a></h3>
+A tutoring marketplace for students in Syria, with identity and qualification checks for teachers and accounts for institutes and schools. I am its solo founder. Open for browsing now; booking and payment open after approval.
+<br><br><code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://alwazour-agency.pages.dev/en/"><img src="assets/agency.jpg" alt="Alwazour Agency home page" width="430"></a>
+<h3><a href="https://alwazour-agency.pages.dev/en/">Alwazour Agency</a></h3>
+My independent digital studio: bilingual websites and stores, automation, content and film for businesses.
+<br><br><code>Websites</code> <code>AI automation</code> <code>Content</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://alwazour.vercel.app"><img src="assets/client.jpg" alt="Arabic storefront built for a technology-supply business" width="430"></a>
+<h3><a href="https://alwazour.vercel.app">Client work: a technology-supply storefront</a></h3>
+I took a Damascus technology-supply business from no online presence to a live Arabic right-to-left storefront with a product-inquiry flow.
+<br><br><code>Next.js</code> <code>Arabic RTL</code> <code>Catalogue</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://tumaninah-app.pages.dev"><img src="assets/tumaninah.jpg" alt="Tumaninah home screen" width="430"></a>
+<h3><a href="https://tumaninah-app.pages.dev">Tumaninah</a></h3>
+A free, ad-free companion for Quran, adhkar, tasbih and prayer times, in Arabic and English, with no accounts and no tracking.
+<br><br><code>Web app</code> <code>Works offline</code> <code>No server</code>
+</td>
+</tr>
+</table>
 
-Bilingual Arabic and English business websites with a working inquiry path, and single workflow automations. Fixed scope, one fixed quote once I have seen your brief, the source handed over, and a written handover so you can keep the site running yourself. No published price list: the same deliverable costs a shop owner and a national company very different amounts, so the quote follows the scope.
+## Open source
 
-Case study of a delivered client build, with the test counts and the one known failure written down: **[Alwazour, an Arabic right-to-left storefront and inquiry flow](https://zuhair-portfolio.vercel.app/projects/alwazour)**.
-
-### The company
-
-**[Ostazi](https://ostazi-edu.com)** (`ostazi-edu.com`) is a private tutoring platform I designed,
-built, and run alone — no co-founder, no team. It connects students across Syria with vetted
-private teachers and runs the whole loop in one place: phone-OTP authentication, a booking state
-machine that survives reschedules and cancellations, a commission ledger that reconciles every
-payout, teacher verification, and separate account types for institutes and schools. It has been
-in production, taking real bookings, for months. Everything below is what I build when I'm not
-shipping Ostazi.
-
-### How I work
-
-- **Systems, not snippets** — every repo here is architecture, working code, and a real test suite. If it claims a number, the tests are in the repo.
-- **Local-first AI** — Ollama pipelines, zero paid API keys, hallucination guards built into the control flow rather than bolted on. If the model can't ground an answer, the system says so instead of guessing.
-- **Honesty as a feature** — synthetic data is labelled synthetic, torn-down infra is marked archived, and known limitations are written down in the README, not hidden.
-
-### Selected builds
-
-| | Project | What it is |
+| Project | What it does | Proof |
 |---|---|---|
-| 🧠 | **[claude-skills-and-systems](https://github.com/Zuhair-01/claude-skills-and-systems)** | 360 production-grade agent skills plus the routing systems that run them — the library that bootstraps a new Claude Code / OpenCode machine in minutes. Public, MIT, and the system behind most of the repos below. |
-| 🧭 | **[open-axis](https://github.com/Zuhair-01/open-axis)** | A local control plane that routes an engineering task to Claude Code, OpenCode, or Codex based on capability tier, with real fallback when one fails and durable task state that survives a restart. The dispatcher I wanted and couldn't find. 45/45 tests. |
-| 🧩 | **[kyros](https://github.com/Zuhair-01/kyros)** | Deterministic task-routing dispatcher plus a GPU mutex so local and cloud model jobs never fight over the same card. Auditable tier selection — you can see exactly why a job went where. Zero dependencies, 16/16 tests. |
-| 📄 | **[ai-contract-intelligence](https://github.com/Zuhair-01/ai-contract-intelligence)** | Local-LLM extraction, risk flagging and natural-language search over PDF contracts, which reports the fields it *couldn't* find as clearly as the ones it could. Zero paid API keys. |
-| 🌉 | **[chrome-agent-bridge](https://github.com/Zuhair-01/chrome-agent-bridge)** | Universal Chrome control for any AI coding agent — OpenCode, Codex, Claude Code, anything with a shell. Speaks the Chrome DevTools Protocol directly, so there's no extension to install and nothing to keep in sync. |
-| 🛡️ | **[ai-security-log-analyzer](https://github.com/Zuhair-01/ai-security-log-analyzer)** | A deterministic detection engine — brute force, impossible travel, port scans — with local-LLM incident summaries layered on top for the human reading the alert. The detection is rules you can audit; the LLM only writes the prose. 12/12 tests. |
-| 🗣️ | **[laya-windows](https://github.com/Zuhair-01/laya-windows)** | Windows port of a typed-decision AI (ONNX Runtime + DirectML) — a Core ML / Apple Neural Engine alternative with first-class Arabic support. No text generation, no hallucination, runs on any DX12 GPU. |
-| 📈 | **[nabd](https://github.com/Zuhair-01/nabd)** | Free-first B2B sales-intelligence engine: buying-signal detection, ICP-based company discovery, transparent scoring, and outreach drafting — built entirely without paid APIs. Archived now (infra torn down) but the code is complete and runnable. |
-| 🖼️ | **[open-pinterest](https://github.com/Zuhair-01/open-pinterest)** | A Claude Code skill that finds, evaluates, and downloads real design / UI / motion references from Pinterest — images and video — cuts the subject out of the background, and hands it to the frontend build. Installable as a plugin. |
-| 🧰 | **[claude-code-setup](https://github.com/Zuhair-01/claude-code-setup)** | My previous working Claude Code environment, published as-is. Superseded by [claude-skills-and-systems](https://github.com/Zuhair-01/claude-skills-and-systems) — start there. |
+| **[claude-skills-and-systems](https://github.com/Zuhair-01/claude-skills-and-systems)** | A library of agent skills for Claude Code, plus the router that picks the right one. One command sets up a new machine. | 350+ skills, MIT |
+| **[open-axis](https://github.com/Zuhair-01/open-axis)** | Sends each engineering task to Claude Code, OpenCode or Codex, falls back when one fails, and keeps task state across restarts. | 45/45 tests |
+| **[chrome-agent-bridge](https://github.com/Zuhair-01/chrome-agent-bridge)** | Lets any coding agent with a shell drive Chrome over the DevTools Protocol. No extension. | CLI + skill |
+| **[laya-windows](https://github.com/Zuhair-01/laya-windows)** | Windows port of [Laya](https://github.com/NandhaKishorM/laya) by Convai: typed decisions with Arabic support, on any DirectX 12 GPU. | ONNX, DirectML |
+| **[ai-contract-intelligence](https://github.com/Zuhair-01/ai-contract-intelligence)** | Reads PDF contracts with a local model, flags risks, and says which fields it could not find. | No paid API keys |
+| **[ai-security-log-analyzer](https://github.com/Zuhair-01/ai-security-log-analyzer)** | Auditable rules detect brute force, impossible travel and port scans; a local model only writes the summary. Synthetic data. | 12/12 tests |
 
 <details>
 <summary><b>More from the workshop</b></summary>
-<br>
 
-- **[enterprise-ai-assistant](https://github.com/Zuhair-01/enterprise-ai-assistant)** — a natural-language business assistant that will only answer from the results of a SQL query it actually executed. If the data isn't there, it says so. Local Ollama, no keys.
-- **[enterprise-bi-platform](https://github.com/Zuhair-01/enterprise-bi-platform)** — a BI dashboard sitting on top of a real CSV validation / cleaning / transform pipeline, not a spreadsheet with a chart library.
-- **[ai-contract-intelligence](https://github.com/Zuhair-01/ai-contract-intelligence)** — local-LLM extraction, risk flagging, and natural-language search over PDF contracts, that reports the fields it *couldn't* find as clearly as the ones it could.
-- **[the full workshop →](https://github.com/Zuhair-01?tab=repositories)**
+- **[−34°](https://zuhair-01.github.io/severny-les-34/)**: a rally and drifting game you can play in the browser ([code](https://github.com/Zuhair-01/severny-les-34))
+- **[kyros](https://github.com/Zuhair-01/kyros)**: task-routing dispatcher with a GPU mutex, zero dependencies, 16/16 tests
+- **[enterprise-ai-assistant](https://github.com/Zuhair-01/enterprise-ai-assistant)**: answers business questions only from SQL it actually ran
+- **[enterprise-bi-platform](https://github.com/Zuhair-01/enterprise-bi-platform)**: dashboard on a real CSV cleaning pipeline, synthetic data
+- **[open-pinterest](https://github.com/Zuhair-01/open-pinterest)**: agent skill that collects design and motion references
+- **[nabd](https://github.com/Zuhair-01/nabd)**: B2B buying-signal engine built without paid APIs (archived)
 
 </details>
 
-<sub><b>alwazour</b> — a live Arabic-RTL technology-supply storefront I built and run for a Damascus business (catalogue + inquiry flow). Private repo, real customers.</sub>
+## Working with me
 
-### GitHub stats
+Fixed scope, one quote after I have read your brief, source code handed over, and a written handover so you can run it yourself. Start from the [portfolio](https://zuhair-portfolio.vercel.app) or the [agency](https://alwazour-agency.pages.dev/en/).
 
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=Zuhair-01&show_icons=true&hide_border=true&bg_color=00000000&title_color=eef1fb&text_color=9aa3bd&icon_color=6d8bff">
-<img height="165" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=Zuhair-01&show_icons=true&hide_border=true">
-</picture>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=Zuhair-01&layout=compact&hide_border=true&bg_color=00000000&title_color=eef1fb&text_color=9aa3bd">
-<img height="165" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=Zuhair-01&layout=compact&hide_border=true">
-</picture>
-</div>
+## GitHub stats
 
 <div align="center">
-<br>
-<a href="https://zuhair-portfolio.vercel.app"><b>Portfolio</b></a> ·
-<a href="https://ostazi-edu.com">Ostazi</a> ·
-<a href="https://www.linkedin.com/in/zuhairalwazzour">LinkedIn</a> ·
-<a href="https://x.com/zuhairalwazzour">X</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg"><img height="165" src="stats-light.svg" alt="GitHub stats: stars, commits, pull requests, issues"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="langs-dark.svg"><img height="165" src="langs-light.svg" alt="Most used languages"></picture>
 </div>
