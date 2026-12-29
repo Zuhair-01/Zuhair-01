@@ -1,31 +1,35 @@
 <div align="center">
 
-<img src="banner.svg" alt="Zuhair Alwazzour: AI engineer and freelance web developer, founder of Ostazi. Portrait drawn with code." width="900">
+<img src="cover.webp" alt="Zuhair Alwazzour, AI engineer and freelance web developer. Builds websites, automations and local AI; runs Ostazi and Alwazour Agency; speaks Arabic and English." width="900" height="506">
 <br>
 <sub>the portrait also runs in a terminal: <code>./portrait.sh</code></sub>
 
 **AI & Cybersecurity engineering student.** I build bilingual websites, automations and AI systems, and I run my own products.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-case%20studies-f2a93b?style=for-the-badge)](https://zuhair-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/zuhairalwazzour)
-[![X](https://img.shields.io/badge/X-follow-30363d?style=for-the-badge)](https://x.com/zuhairalwazzour)
-[![Instagram AI](https://img.shields.io/badge/Instagram-zuhair.__ai-c13584?style=for-the-badge)](https://instagram.com/zuhair._ai)
-[![Instagram careers](https://img.shields.io/badge/Instagram-zuhaira.careers-c13584?style=for-the-badge)](https://instagram.com/zuhaira.careers)
+<p>
+<a href="https://zuhair-portfolio.vercel.app"><img src="assets/portfolio.svg" alt="Portfolio and case studies" width="220" height="32"></a>
+<a href="https://www.linkedin.com/in/zuhairalwazzour"><img src="assets/linkedin.svg" alt="LinkedIn" width="96" height="32"></a>
+<a href="https://x.com/zuhairalwazzour"><img src="assets/x.svg" alt="X" width="46" height="32"></a>
+<a href="https://instagram.com/zuhair._ai"><img src="assets/ig-ai.svg" alt="Instagram zuhair._ai" width="172" height="32"></a>
+<a href="https://instagram.com/zuhaira.careers"><img src="assets/ig-careers.svg" alt="Instagram zuhaira.careers" width="214" height="32"></a>
+</p>
 
 </div>
+
+<img src="assets/rule.svg" alt="" width="900" height="4">
 
 ## Businesses and products
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ostazi-edu.com"><img src="assets/ostazi.jpg" alt="Ostazi home page" width="430"></a>
+<a href="https://ostazi-edu.com"><img src="assets/ostazi.webp" alt="Ostazi home page" width="430" height="215"></a>
 <h3><a href="https://ostazi-edu.com">Ostazi</a></h3>
 A tutoring marketplace for students in Syria, with identity and qualification checks for teachers and accounts for institutes and schools. I am its solo founder. Open for browsing now; booking and payment open after approval.
 <br><br><code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://alwazour-agency.pages.dev/en/"><img src="assets/agency.jpg" alt="Alwazour Agency home page" width="430"></a>
+<a href="https://alwazour-agency.pages.dev/en/"><img src="assets/agency.webp" alt="Alwazour Agency home page" width="430" height="215"></a>
 <h3><a href="https://alwazour-agency.pages.dev/en/">Alwazour Agency</a></h3>
 My independent digital studio: bilingual websites and stores, automation, content and film for businesses.
 <br><br><code>Websites</code> <code>AI automation</code> <code>Content</code>
@@ -33,19 +37,21 @@ My independent digital studio: bilingual websites and stores, automation, conten
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://alwazour.vercel.app"><img src="assets/client.jpg" alt="Arabic storefront built for a technology-supply business" width="430"></a>
+<a href="https://alwazour.vercel.app"><img src="assets/client.webp" alt="Arabic storefront built for a technology-supply business" width="430" height="215"></a>
 <h3><a href="https://alwazour.vercel.app">Client work: a technology-supply storefront</a></h3>
 I took a Damascus technology-supply business from no online presence to a live Arabic right-to-left storefront with a product-inquiry flow.
 <br><br><code>Next.js</code> <code>Arabic RTL</code> <code>Catalogue</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://tumaninah-app.pages.dev"><img src="assets/tumaninah.jpg" alt="Tumaninah home screen" width="430"></a>
+<a href="https://tumaninah-app.pages.dev"><img src="assets/tumaninah.webp" alt="Tumaninah home screen" width="430" height="215"></a>
 <h3><a href="https://tumaninah-app.pages.dev">Tumaninah</a></h3>
 A free, ad-free companion for Quran, adhkar, tasbih and prayer times, in Arabic and English, with no accounts and no tracking.
 <br><br><code>Web app</code> <code>Works offline</code> <code>No server</code>
 </td>
 </tr>
 </table>
+
+<img src="assets/rule.svg" alt="" width="900" height="4">
 
 ## Open source
 
@@ -70,13 +76,17 @@ A free, ad-free companion for Quran, adhkar, tasbih and prayer times, in Arabic 
 
 </details>
 
+<img src="assets/rule.svg" alt="" width="900" height="4">
+
 ## Working with me
 
 Fixed scope, one quote after I have read your brief, source code handed over, and a written handover so you can run it yourself. Start from the [portfolio](https://zuhair-portfolio.vercel.app) or the [agency](https://alwazour-agency.pages.dev/en/).
 
+<img src="assets/rule.svg" alt="" width="900" height="4">
+
 ## GitHub stats
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg"><img height="165" src="stats-light.svg" alt="GitHub stats: stars, commits, pull requests, issues"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="langs-dark.svg"><img height="165" src="langs-light.svg" alt="Most used languages"></picture>
+<img src="stats-card.svg" alt="GitHub stats: stars, commits, pull requests, issues" width="381" height="165">
+<img src="langs-card.svg" alt="Most used languages" width="300" height="165">
 </div>
